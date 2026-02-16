@@ -1,0 +1,33 @@
+/* This is a CSS comment */
+ 
+/* Styles for the body element (the entire page) */
+body {
+    background-color: #f4f4f4; /* Sets a light gray background color */
+    font-family: Arial, sans-serif; /* Defines the default font family */
+    margin: 0; /* Removes default browser margin */
+    padding: 20px; /* Adds spacing around the content */
+    color: #333; /* Sets the default text color to dark gray */
+}
+ 
+/* Styles for all h1 headings */
+h1 {
+    color: blue; /* Sets the text color to blue */
+    font-size: 2.5em; /* Sets the font size */
+    border-bottom: 2px solid #ccc; /* Adds a bottom border */
+    padding-bottom: 10px; /* Adds space below the border */
+}
+ 
+/* Styles for all p (paragraph) elements */
+p {
+    color: red; /* Sets the text color to red */
+    line-height: 1.5; /* Increases space between lines of text */
+}
+ 
+/* Styles for a specific class named 'container' */
+.container {
+    width: 80%; /* Sets the width to 80% of its parent element */
+    margin: 0 auto; /* Centers the container horizontally on the page */
+    background-color: #fff; /* Sets a white background color */
+    padding: 15px; /* Adds internal spacing */
+    box-shadow: 0 0 10px rgba(0,0,0,0.1); /* Adds a subtle shadow effect */
+}
